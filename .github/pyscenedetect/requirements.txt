@@ -1,1 +1,1 @@
-scenedetect-headless==0.7.3
+scenedetect-headless==0.7.4
